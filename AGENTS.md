@@ -1,6 +1,7 @@
 # gameroom
 
-Read [VISION.md](VISION.md) for the product direction guiding this work.
+Read [VISION.md](VISION.md) for the product direction and
+[docs/INTEGRATION.md](docs/INTEGRATION.md) for the implemented game contract.
 
 Use Bun. Keep the gathering persistent across independent games; Cribbage is the
 first URL integration. The cozy game den is the visual direction. Keep controls
@@ -14,6 +15,8 @@ as accessible HTML over environmental artwork.
   reducer. Metadata is an index for atomic writes, not an alternate source of truth.
 - Preserve command IDs across retries, expected revisions, attribution and immutable
   history. Change the protocol version before changing existing replay semantics.
+- Keep [docs/INTEGRATION.md](docs/INTEGRATION.md) synchronized with the implemented
+  launch URL and iframe contract when changing integration behavior.
 - Games remain independently deployed apps. Coordinate via create/join URLs;
   preserve legacy return URLs without requiring back links. Names are preferences,
   never identities. Keep game-specific Firebase
@@ -77,7 +80,7 @@ verification command. Preserve the pinned Linux ARM64 Playwright container in CI
 - Launch behavior comes only from GameroomEnabled. Never infer integration from
   a URL, title or document ID, or invent metadata absent from the shared source.
 - PR N previews are served at `https://gameroom.boardgamescafe.org/prN/`,
-  sharing production’s origin by the owner’s choice for BGA Boss testing. Keep
+  sharing production’s origin and trust boundary by the owner’s choice. Keep
   preview build credentials read-only; publish validated static artifacts from
   the main-branch workflow. Never publish fork previews on this trusted origin.
 - PR previews use the shared production project. Deploy additive reviewed rules

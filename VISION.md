@@ -6,12 +6,12 @@ the visit.**
 
 - **Gather, then choose.** Friends enter a shared room, catch up, browse the games
   together and decide what to play.
-- **Get everyone to the table.** Choosing a game gets the selected friends to
-  the same table. Gameroom handles routine setup and joining, without copying
+- **Get everyone into the game.** Choosing a game gets the room’s members to
+  the same game. Gameroom handles routine setup and joining, without copying
   table links or rebuilding the group in each game.
 - **Keep the gathering alive.** Games open independently while the room stays
-  open. Presence, chat, voice and video continue before, during and between
-  games. Switching games keeps the same people and conversation together.
+  open. Presence, chat and future voice/video belong to the room before, during and
+  between games. Switching games keeps the same people and conversation together.
 - **Make it feel like a game den.** A cozy room and graphical shelves invite
   browsing. A collection of any size stays easy to explore, with clear,
   accessible controls.
