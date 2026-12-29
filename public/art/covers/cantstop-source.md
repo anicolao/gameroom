@@ -1,3 +1,5 @@
+# Can’t Stop cover source
+
 Generated using the built-in imagegen tool, 2026-11-06.
 Output: public/art/covers/cantstop.png
 Reference: ../cantstop/artifacts/closed-desktop.png, inspected to identify its palette, diamond board, ivory stepping stones, colored round markers, black pawns and red dice.

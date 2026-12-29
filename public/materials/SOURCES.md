@@ -9,5 +9,6 @@ These locally bundled scans are from Poly Haven, licensed CC0.
 
 These CC0 assets were reused from the sibling Can’t Stop project, which reused
 them from Cribbage. Their original provenance and license are retained. The
-shelf lab uses the walnut diffuse, normal and roughness scans and the HDR
-environment. Plaster, belt ribs, printing and box backs are procedural.
+production cabinet and rendering lab use the walnut diffuse, normal and roughness
+scans and the HDR environment. Plaster, belt ribs, printing and box backs are
+procedural.
